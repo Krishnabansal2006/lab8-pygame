@@ -1,0 +1,8 @@
+# 1.0.0 (2026-12-04)
+
+
+### Features
+
+* add spawn square ([a6c4e5b](https://github.com/Krishnabansal2006/lab8-pygame/commit/a6c4e5b423aa637d41ad693491d1fbaaa7e81fb5))
+* Chasing Behavior and clean up ([15f8e42](https://github.com/Krishnabansal2006/lab8-pygame/commit/15f8e4251aed5cba837ebaa33bf9dffbdc50ab73))
+* life span and rebirth with final clean up ([25617ad](https://github.com/Krishnabansal2006/lab8-pygame/commit/25617ad6b719d0fa74ddaa1f6a99d3ad34ea19c4))
