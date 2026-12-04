@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.0.0...v1.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** run renovate CLI via npx ([ae3f184](https://github.com/Krishnabansal2006/lab8-pygame/commit/ae3f184fed0132414d59130d0a4335b038ee7be6))
+
 # 1.0.0 (2026-12-04)
 
 
