@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.0.1...v1.0.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* resolve boid boundary wrap bug ([54ca673](https://github.com/Krishnabansal2006/lab8-pygame/commit/54ca6739ac1296df25594a2162e9edb5f06927bd))
+
 ## [1.0.1](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.0.0...v1.0.1) (2026-12-04)
 
 
