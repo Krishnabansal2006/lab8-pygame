@@ -1,3 +1,13 @@
+# [2.0.0](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.1.0...v2.0.0) (2026-12-04)
+
+
+* feat!: redesign simulation configuration structure ([8fe63a9](https://github.com/Krishnabansal2006/lab8-pygame/commit/8fe63a99fd37995e94204700d1170ec36bdd1713))
+
+
+### BREAKING CHANGES
+
+* simulation config now uses new parameter format
+
 # [1.1.0](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.0.2...v1.1.0) (2026-12-04)
 
 
