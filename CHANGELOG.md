@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.0.2...v1.1.0) (2026-12-04)
+
+
+### Features
+
+* add pause and reset controls to simulation ([9527478](https://github.com/Krishnabansal2006/lab8-pygame/commit/952747856185c31b7e2237928cd1bbaad7bcea95))
+
 ## [1.0.2](https://github.com/Krishnabansal2006/lab8-pygame/compare/v1.0.1...v1.0.2) (2026-12-04)
 
 
